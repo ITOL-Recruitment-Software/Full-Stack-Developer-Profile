@@ -3,7 +3,6 @@
   <h3>Full-Stack Developer | Building scalable web apps and interactive experiences</h3>
 
   <p align="center">
-    <!-- Social & Professional -->
     <a href="mailto:YourEmailHere">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
@@ -22,8 +21,6 @@
     <a href="YourPortfolioHere">
       <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
     </a>
-
-    <!-- Developer Communities & Profiles -->
     <a href="https://dev.to/YourUsername">
       <img src="https://img.shields.io/badge/DEV_Community-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="DEV Community"/>
     </a>
